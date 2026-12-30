@@ -73,6 +73,19 @@ Fragistan is independently developed and maintained. The platform is actively ev
 - Website: https://fragistan.pages.dev
 - Instagram: https://www.instagram.com/fragistan.pk/
 
+
+## Platform Preview
+
+### Homepage
+![Fragistan Homepage](screenshots/homepage.png)
+
+### Fragrance Discovery
+![Fragrance Discovery](screenshots/discovery.png)
+
+### Pakistani Fragrance Houses
+![Fragrance Houses](screenshots/houses.png)
+
+
 ---
 
 <p align="center">
